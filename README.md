@@ -115,6 +115,28 @@ Both confidence intervals are entirely above zero, indicating that the salary di
 
 The median-based interval is especially important because the median is not a metric for which the Central Limit Theorem provides the same direct standard error calculation as the mean. Bootstrapping therefore provides a practical way to quantify uncertainty for this metric.
 
+## Key Visualizations
+
+### 1. Median Annual Salary by Education Requirement
+
+![Median Annual Salary](eda.png)
+
+This visualization compares median annual salaries across eight education levels, highlighting the relationship between education requirements and earning potential.
+
+### 2. Salary Distribution by Education Requirement
+
+![Salary Distribution](eda_1.png)
+
+The boxplots illustrate salary variability, median values, and differences in salary distributions across education levels.
+
+### 3. Bootstrap Analysis of Mean Salary Difference
+
+![Bootstrap Distribution](bootstrap_1.png)
+
+Using 10,000 bootstrap resamples, I estimated a 95% confidence interval for the observed mean salary difference of $25,706.49 between Bachelor's-degree and High-School-level occupations.
+
+**95% Confidence Interval:** $25,167.28 – $26,242.48
+
 ## 7. Limitations
 
 This analysis has several limitations.
