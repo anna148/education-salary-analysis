@@ -36,8 +36,12 @@ Each observation represents an occupation within a specific geographic area, so 
 ## Project Notebooks
 
 - `01_eda.ipynb` — Exploratory data analysis, data quality checks, salary distributions, outlier analysis, and education-level comparisons.
-- `02_hypothesis_test.ipynb` — Permutation test for the main hypothesis. *(To be completed.)*
-- `03_bootstrap_analysis.ipynb` — Bootstrap uncertainty analysis. *(To be completed.)*
+- `02_hypothesis_test.ipynb` — Permutation test comparing Bachelor's Degree and High School Diploma or Equivalent occupations.
+- `03_bootstrap_analysis.ipynb` — Bootstrap uncertainty analysis for the mean and median salary differences.
+
+## Presentation
+
+- [Education and Salary Analysis Presentation](presentation/Education%20and%20Salary%20Analysis_Anamika.pptx)
 
 ## 4. Methods
 
